@@ -110,16 +110,21 @@ class RemoveAvatar extends SpecialPage {
 
 		// If the request was POSTed, then delete the avatar
 		if ( $request->wasPosted() ) {
-			$this->onSubmit();
-			$out->wrapWikiMsg( '<div class="successbox">$1</div>', 'avatarupload-removesuccess' );
-			if ( $userIsPrivileged ) {
-				// No point in showing this message to mortals, they can't
-				// remove others' avatars anyway
-				$out->addHTML(
-					'<div><a href="' . htmlspecialchars( $this->getPageTitle()->getFullURL() ) . '">' .
-						$this->msg( 'avatarupload-removeanother' )->escaped() .
-					'</a></div>'
-				);
+			if ( !$this->getContext()->getCsrfTokenSet()->matchToken( $request->getVal( 'wpEditToken' ) ) ) {
+				$out->wrapWikiMsg( '<div class="errorbox">$1</div>', 'sessionfailure' );
+				$out->addReturnTo( $this->getPageTitle() );
+			} else {
+				$this->onSubmit();
+				$out->wrapWikiMsg( '<div class="successbox">$1</div>', 'avatarupload-removesuccess' );
+				if ( $userIsPrivileged ) {
+					// No point in showing this message to mortals, they can't
+					// remove others' avatars anyway
+					$out->addHTML(
+						'<div><a href="' . htmlspecialchars( $this->getPageTitle()->getFullURL() ) . '">' .
+							$this->msg( 'avatarupload-removeanother' )->escaped() .
+						'</a></div>'
+					);
+				}
 			}
 		} else {
 			// "0" is a valid user name
