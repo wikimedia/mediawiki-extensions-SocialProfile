@@ -118,6 +118,12 @@ class UserProfilePage extends Article {
 			return '';
 		}
 
+		// Do not show the profile of a hidden user to viewers without "hideuser"
+		if ( $this->profileOwner->isHidden() && !$context->getAuthority()->isAllowed( 'hideuser' ) ) {
+			parent::view();
+			return '';
+		}
+
 		$out->addHTML( '<div id="profile-top">' );
 		$out->addHTML( $this->getProfileHeader() );
 		$out->addHTML( '<div class="visualClear"></div></div>' );
