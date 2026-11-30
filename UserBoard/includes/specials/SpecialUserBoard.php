@@ -140,6 +140,10 @@ class SpecialViewUserBoard extends SpecialPage {
 					$output .= Html::errorBox( $this->msg( 'sessionfailure' )->escaped() );
 				}
 			} elseif ( $request->getVal( 'action' ) === 'send' ) {
+				if ( !$currentUser->isRegistered() ) {
+					$out->showErrorPage( 'userboard-anon-send-title', 'userboard-anon-send' );
+					return;
+				}
 				$messageType = $request->getInt( 'message_type' );
 				if ( $messageType !== UserBoard::MESSAGE_PUBLIC && !$this->getConfig()->get( 'UserBoardAllowPrivateMessages' ) ) {
 					$out->showErrorPage( 'userboard-private-messages-disabled-title', 'userboard-private-messages-disabled' );

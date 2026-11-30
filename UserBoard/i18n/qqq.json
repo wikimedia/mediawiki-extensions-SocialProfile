@@ -71,6 +71,7 @@
 	"notification-social-msg-send": "[[mw:Extension:Echo|Echo]] notification title\nParameters:\n* $1 is the user name of the person who sent you a board message\n* $2 is the message they left you, or at least a part of it",
 	"notification-social-msg-send-bundle": "[[mw:Extension:Echo|Echo]] notification when multiple users have sent you board messages.\n$1 is the amount of users who sent you board messages.",
 	"apierror-socialprofile-send-message-nosend": "{{doc-apierror}}",
+	"apierror-socialprofile-send-message-anon": "{{doc-apierror}}",
 	"apihelp-socialprofile-send-message-summary": "{{doc-apihelp-summary|socialprofile-send-message}}",
 	"apihelp-socialprofile-send-message-param-username": "{{doc-apihelp-param|socialprofile-send-message|username}}",
 	"apihelp-socialprofile-send-message-param-message": "{{doc-apihelp-param|socialprofile-send-message|message}}",
@@ -81,5 +82,7 @@
 	"apihelp-userboard-mute-param-mute": "{{doc-apihelp-param|userboard-mute|mute}}",
 	"apihelp-userboard-mute-param-unmute": "{{doc-apihelp-param|userboard-mute|unmute}}",
 	"userboard-private-messages-disabled": "Error that shows if a feature is unavailable because private messages are disabled.",
-	"userboard-private-messages-disabled-title": "Title of the error page that is shown if a feature is unavailable because private messages are disabled."
+	"userboard-private-messages-disabled-title": "Title of the error page that is shown if a feature is unavailable because private messages are disabled.",
+	"userboard-anon-send": "Error shown when an anonymous user tries to post a message on a user board.",
+	"userboard-anon-send-title": "Title of the error page shown when an anonymous user tries to post a message on a user board."
 }

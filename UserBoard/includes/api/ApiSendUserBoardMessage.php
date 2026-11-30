@@ -11,6 +11,9 @@ class ApiSendUserBoardMessage extends ApiBase {
 		$message_type = (int)$main->getVal( 'type', (string)UserBoard::MESSAGE_PUBLIC );
 
 		$user = $this->getUser();
+		if ( !$user->isRegistered() ) {
+			$this->dieWithError( 'apierror-socialprofile-send-message-anon', 'anon' );
+		}
 		$readOnlyMode = MediaWikiServices::getInstance()->getReadOnlyMode();
 
 		// Don't allow blocked users to send messages and also don't allow message
