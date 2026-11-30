@@ -106,6 +106,11 @@ class UserBoard {
 	 * @return int|false The inserted value of ub_id row, or false if it was not sent
 	 */
 	public function sendBoardMessage( $sender, $recipient, $message, $message_type = 0 ) {
+		// Only registered users may post board messages.
+		if ( !$sender->isRegistered() ) {
+			return false;
+		}
+
 		$allowPrivateMessages = MediaWikiServices::getInstance()->getMainConfig()
 			->get( 'UserBoardAllowPrivateMessages' );
 		if ( $message_type !== self::MESSAGE_PUBLIC && !$allowPrivateMessages ) {

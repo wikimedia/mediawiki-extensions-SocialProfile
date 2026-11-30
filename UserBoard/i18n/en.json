@@ -68,6 +68,7 @@
 	"notification-social-msg-send": "$1 just left a message on your user board.<br /><br />''$2''",
 	"notification-social-msg-send-bundle": "{{PLURAL:$1|One message|$1 messages|100=99+ messages}} have been left on your user board.",
 	"apierror-socialprofile-send-message-nosend": "You cannot send messages.",
+	"apierror-socialprofile-send-message-anon": "You must be logged in to send board messages.",
 	"apihelp-socialprofile-send-message-summary": "Send a message to a user's UserBoard.",
 	"apihelp-socialprofile-send-message-param-username": "The recipient's user name.",
 	"apihelp-socialprofile-send-message-param-message": "A urlencoded version of the message to send.",
@@ -78,5 +79,7 @@
 	"apihelp-userboard-mute-param-mute": "Users to add to the mute list",
 	"apihelp-userboard-mute-param-unmute": "Users to remove from the mute list",
 	"userboard-private-messages-disabled": "Private messages are disabled on this wiki.",
-	"userboard-private-messages-disabled-title": "Feature disabled"
+	"userboard-private-messages-disabled-title": "Feature disabled",
+	"userboard-anon-send": "You must be logged in to send board messages.",
+	"userboard-anon-send-title": "Login required"
 }
