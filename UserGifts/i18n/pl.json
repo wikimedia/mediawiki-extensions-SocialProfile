@@ -33,7 +33,7 @@
 	"g-error-message-invalid-link": "Link który wprowadziłeś jest nieprawidłowy.",
 	"g-error-message-login": "Należy [[Special:UserLogin|zalogować się]] aby dawać prezenty.",
 	"g-error-message-no-user": "Użytkownik, którego próbujesz wyświetlić nie istnieje.",
-	"g-error-message-to-yourself": "Nie można dać prezentu samemu siebie.",
+	"g-error-message-to-yourself": "Nie można dać sobie prezentu.",
 	"g-error-title": "Ojej. Nie można tego zrobić!",
 	"g-file-instructions": "Obrazek musi być w formacie jpeg, png lub gif (gif bez animacji) oraz musi być mniejszy niż 100kb.",
 	"g-from": "od [[User:$1|$1]]",
