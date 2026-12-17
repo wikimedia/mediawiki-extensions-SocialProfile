@@ -1,10 +1,19 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
 	"user-stats-comments": "تبصرے",
+	"user-profile-preferences-emails": "ای میل اطلاعاں",
+	"user-profile-preferences-emails-personalmessage": "جݙاں ذاتی سنیہا بھیڄا ونجے",
+	"user-profile-preferences-emails-friendfoe": "جݙاں کوئی ٻیا ورتکار تہاکوں دوست یا دشمن بݨاوے",
+	"user-profile-preferences-emails-gift": "جݙاں تہاکوں تحفہ ملے",
+	"user-profile-preferences-emails-level": "جݙاں اڳلے درجے تے ونڄو",
+	"user-profile-preferences-emails-weekly": "ہفتہ وار ای میل تازہ کاریاں گھنو",
+	"user-profile-preferences-miscellaneous": "متفرق",
+	"user-profile-preferences-miscellaneous-show-year-of-birth": "پیدائش دا سال ݙکھاؤ",
 	"user-profile-privacy-status-privacy-public": "عوام/ پبلک",
 	"removeavatar-reason": "سبب",
 	"avatarlogpage": "اوَتار لاگ",
