@@ -67,6 +67,7 @@
 	"notification-social-msg-send": "$1 همدا اوس ستاسو پيغام‌دړه کې پيغام پرېښود <br /><br />''$2''",
 	"notification-social-msg-send-bundle": "ستاسو پيغام دړه کې {{PLURAL:$1|يو پيغام|$1 پيغامونه|100=99+ پيغامونه}} ليکل‌شوې دي.",
 	"apierror-socialprofile-send-message-nosend": "تاسو پيغامونه نشئ لېږلای.",
+	"apierror-socialprofile-send-message-anon": "د پيغام دړې د پيغامونو لېږلو لپاره تاسو بايد ننوتلي ياست.",
 	"apihelp-socialprofile-send-message-summary": "د کارن کارن‌پيغام‌دړې ته پيغام لېږل",
 	"apihelp-socialprofile-send-message-param-username": "د ترلاسه کوونکي کارن نوم.",
 	"apihelp-socialprofile-send-message-param-message": "د لېږل‌کېدونکي پيغام د وېبتړ‌کوډشوې بلبڼه.",
@@ -77,5 +78,7 @@
 	"apihelp-userboard-mute-param-mute": "کارنان چوپ لړ ته ورگډول",
 	"apihelp-userboard-mute-param-unmute": "کارنان چوپ لړ نه لرې‌کول",
 	"userboard-private-messages-disabled": "دې ويکي کې ځانواله پيغامونه ناچارن دي.",
-	"userboard-private-messages-disabled-title": "ځانگړنه ناچارنه شوې"
+	"userboard-private-messages-disabled-title": "ځانگړنه ناچارنه شوې",
+	"userboard-anon-send": "د پيغام دړې د پيغامونو لېږلو لپاره تاسو بايد ننوتلي ياست.",
+	"userboard-anon-send-title": "ننوتل اړین دي"
 }

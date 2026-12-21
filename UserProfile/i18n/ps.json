@@ -226,5 +226,9 @@
 	"apihelp-smpuserprofiletype-summary": "د کارن کارن‌مخ ډول ترلاسه‌کول يا د خپل کارن‌مخ ډول اوڼل",
 	"apihelp-smpuserprofiletype-param-do": "چاره چې بايد ترسره شي (ترلاسه‌کول يا اوڼل)",
 	"apihelp-smpuserprofiletype-param-user": "کارن نوم (يوازې اړوند کله چې <kbd>وکړه</kbd>، <kbd>واخله</kbd> وي، ځکه چې دا چلنوال د نورو کارنانو د کارن مخ ډولونو اوڼلو لپاره نه شي کارېدای، يوازې ستاسې لپاره کارېدلی شي)",
-	"random-users-avatars-title": "له ټولنې ليدنه کول"
+	"random-users-avatars-title": "له ټولنې ليدنه کول",
+	"logentry-profile-changedsection": "$1 د $3 د کارن پېژنيال \"$4\" برخه {{GENDER:$2|بدله کړه}}",
+	"logentry-profile-changedprofile": "$1 د $3 کارن پېژنيال {{GENDER:$2|بدل کړ}}",
+	"logentry-avatar-upload": "$1 يوه نوې ځان‌بڼه {{GENDER:$2|راپورته کړه}}",
+	"logentry-avatar-remove": "$1 د $3 ځان‌بڼه {{GENDER:$2|لرې کړه}}"
 }
