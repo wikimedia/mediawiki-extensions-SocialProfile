@@ -1,8 +1,26 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
-	"useractivity-filter": "چھاݨاں"
+	"useractivity": "دوستاں دی سرگرمی",
+	"useractivity-desc": "ورتوواں دی سماجی سرگرمی ݙکھیندا ہے",
+	"useractivity-award": "$1 کوں ہک انعام ملیا",
+	"useractivity-all": "سبھ ݙیکھو",
+	"useractivity-edit": "$1 {{PLURAL:$4|ورقے وچ ترمیم کیتی|ہیٹھ ݙتے ورقیاں وچ ترمیم کیتی:}} $3",
+	"useractivity-foe": "$1 ہُݨ $3 نال {{PLURAL:$2|دشمن ہے|دشمن ہن}}",
+	"useractivity-filter": "چھاݨاں",
+	"useractivity-friend": "$1 ہُݨ $3 نال {{PLURAL:$2|دوست ہے|دوست ہن}}",
+	"useractivity-gift": "$1 کوں $2 ولوں تحفہ ملیا",
+	"useractivity-group-edit": "{{PLURAL:$1|ہک ترمیم|$1 ترمیماں}}",
+	"useractivity-group-comment": "{{PLURAL:$1|ہک تبصرہ|$1 تبصرے}}",
+	"useractivity-group-user_message": "{{PLURAL:$1|ہک پیغام|$1 پیغام}}",
+	"useractivity-group-friend": "{{PLURAL:$1|ہک دوست|$1 دوست}}",
+	"useractivity-network-thought": "'''[[User:$1|$2]]''' دا $3 نیٹ ورک کیتے ہک خیال ہے",
+	"useractivity-siteactivity": "سائٹ سرگرمی",
+	"useractivity-title": "دوستاں دی سرگرمی",
+	"useractivity-user_message": "$1 {{PLURAL:$4|$3 کوں پیغام بھیجیا|$3 کوں پیغام بھیجے}}",
+	"useractivity-comment": "$1 {{PLURAL:$4|ورقے تے تبصرہ کیتا|ہیٹھ ݙتے ورقیاں تے تبصرہ کیتا:}} $3"
 }

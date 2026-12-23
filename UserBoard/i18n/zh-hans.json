@@ -72,6 +72,7 @@
 	"notification-social-msg-send": "$1于您的用户墙上留下了消息。<br /><br />''$2''",
 	"notification-social-msg-send-bundle": "您的用户墙上有{{PLURAL:$1|$1条消息|100=99+条消息}}。",
 	"apierror-socialprofile-send-message-nosend": "您无法发送消息。",
+	"apierror-socialprofile-send-message-anon": "您必须登录才能发送用户墙消息。",
 	"apihelp-socialprofile-send-message-summary": "向一位用户的用户墙发送消息。",
 	"apihelp-socialprofile-send-message-param-username": "接收者的用户名。",
 	"apihelp-socialprofile-send-message-param-message": "要发送的URL编码过的消息。",
@@ -82,5 +83,7 @@
 	"apihelp-userboard-mute-param-mute": "要添加到屏蔽列表的用户",
 	"apihelp-userboard-mute-param-unmute": "要从屏蔽列表移除的用户",
 	"userboard-private-messages-disabled": "此wiki已停用私信功能。",
-	"userboard-private-messages-disabled-title": "功能已停用"
+	"userboard-private-messages-disabled-title": "功能已停用",
+	"userboard-anon-send": "您必须登录才能发送用户墙消息。",
+	"userboard-anon-send-title": "需要登录"
 }
