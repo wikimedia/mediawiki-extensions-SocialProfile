@@ -1,0 +1,23 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"socialprofile-desc": "MediaWiki کیتے سماجی اوزاراں دا مجموعہ",
+	"socialprofile-uploads-disabled": "اوتار اپ لوڈ دی سہولت غیر فعال ہے",
+	"apihelp-removeavatar-summary": "اواتار ہٹاؤ، اپݨا یا جے تُہاکوں حق ہے تاں ٻئے ورتن آلے دا وی۔",
+	"apihelp-removeavatar-param-reason": "کہیں ٻئے دا اواتار ہٹاوݨ دی اختیاری وجہ۔",
+	"apihelp-removeavatar-param-user": "اوں ورتن آلے دا ناں جیندا اواتار ہٹاوݨا ہے۔",
+	"apihelp-removeavatar-example-1": "\"Ashley\" ناں آلے ورتن آلے دا اواتار ہٹاؤ",
+	"apihelp-removeavatar-example-2": "\"Elektra\" ناں آلے ورتن آلے دا اواتار مٹاوݨ وجہ \"Blatant copyvio\" نال ہٹاؤ",
+	"apierror-avatar-is-default": "ورتن آلے دا اواتار پہلے طے تھیا ہے۔",
+	"apihelp-uploadavatar-summary": "اواتار اپ لوڈ کرو۔",
+	"apihelp-uploadavatar-example-url": "تصویر https://upload.wikimedia.org/wikipedia/en/b/bc/Wiki.png توں اپݨے اواتار دے طور تے اپ لوڈ کرو۔",
+	"apihelp-uploadavatar-param-file": "نویں اواتار تصویر فائل مواد۔",
+	"apihelp-uploadavatar-param-url": "فائل گھنݨ کیتے URL۔",
+	"apihelp-smpuserprivacy-summary": "پروفائل خانے دی نظر آوݨ (\"رازداری\") لاوݨ کیتے API ماڈیول",
+	"apihelp-smpuserprivacy-param-method": "عمل (\"get\" یا \"set\")",
+	"apihelp-smpuserprivacy-param-field_key": "ہدف خانہ کنجی، جیویں \"Movies\" خانے کیتے up_movies",
+	"apihelp-smpuserprivacy-param-privacy": "نویں رازداری قدر (ایہناں وچوں ہک: public، hidden، friends، foaf)"
+}

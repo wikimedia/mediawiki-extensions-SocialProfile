@@ -1,0 +1,20 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"userwelcome-desc": "لاگ ان ورتوواں کوں ورتُو خاص سماجی معلومات ݙکھاوݨ کیتے <code>&lt;welcomeUser&gt;</code> ٹیگ شامل کریندا ہے",
+	"mp-userlevels-link": "ورتُو درجے",
+	"mp-welcome-upload": "چاڑھو",
+	"mp-welcome-points": "$1 {{PLURAL:$1|پوائنٹ}}",
+	"mp-welcome-needed-points": "[[$1|'''$2''']] تئیں ودھݨ کیتے ''$3'' ہور {{PLURAL:$3|پوائنٹ}} گھنو!",
+	"mp-welcome-logged-in": "سلام $1",
+	"mp-requests-title": "درخواستاں",
+	"mp-requests-message": "تہاݙے کول اڳلی درخواستاں ہن۔",
+	"mp-request-new-message": "نواں پیغام",
+	"mp-request-new-award": "$1 نویں {{PLURAL:$1|انعام}}",
+	"mp-request-new-gift": "$1 نویں {{PLURAL:$1|تحفہ|تحفے}}",
+	"mp-request-new-foe": "$1 نویں {{PLURAL:$1|دشمن}}",
+	"mp-request-new-friend": "$1 نویں {{PLURAL:$1|دوست}}"
+}
