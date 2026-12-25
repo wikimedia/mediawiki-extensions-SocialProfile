@@ -52,6 +52,7 @@
 	"level-advanced-to": "ass op den Niveau <span style=\"font-weight:800;\">$1</span> komm",
 	"level-advance-subject": "Dir sidd elo „$1“ op {{SITENAME}}!",
 	"level-advance-body": "Bonjour $1:\n\nDir sidd elo e(n) \"$2\" op {{SITENAME}}!\n\nEis Felicitatiounen!\n\nD'Equipe vu(n) {{SITENAME}}\n\n--\nWëllt Dir keng E-Maile méi vun eis kréien?\n\nKlickt $3\nan ännert Är Astellungen a schalt den E-Mai-Benoriichtungssystem aus.",
+	"updateeditcounts-updated": "Statistike fir '''$1''' {{PLURAL:$1|Benotzer}} aktualiséiert",
 	"user-stats-weekly-winners": "{{PLURAL:$1|Gewënner|Gewënner}} vun der Woch",
 	"user-stats-monthly-winners": "{{PLURAL:$1|Gewënner|Gewënner}} vum Mount",
 	"user-stats-full-top": "Komplett Top $1",
