@@ -1,7 +1,8 @@
 {
 	"@metadata": {
 		"authors": [
-			"AnakngAraw"
+			"AnakngAraw",
+			"Jojit fb"
 		]
 	},
 	"systemgiftmanager": "Tagapamahala ng Sistema ng mga Handog",
@@ -14,7 +15,7 @@
 	"ga-create-gift": "Lumikha ng handog",
 	"ga-created": "Nalikha na ang handog",
 	"ga-currentimage": "Kasalukuyang larawan",
-	"ga-error-message-invalid-link": "Hindi tanggap ang ipinasok mong kawing.",
+	"ga-error-message-invalid-link": "Hindi tanggap ang ipinasok mong link.",
 	"ga-error-message-no-user": "Hindi umiiral ang tagagamit na sinusubukan mong tingnan.",
 	"ga-error-title": "Ay 'sus, nagkamali ka sa pagliko!",
 	"ga-file-instructions": "Dapat na isang jpeg, png o gif ang larawan mo (walang gumagalaw na mga gif), at dapat na mas mababa kaysa 100 mga kb ang sukat.",

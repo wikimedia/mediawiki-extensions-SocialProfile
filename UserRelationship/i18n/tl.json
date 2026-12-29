@@ -2,7 +2,8 @@
 	"@metadata": {
 		"authors": [
 			"AnakngAraw",
-			"Jack Phoenix"
+			"Jack Phoenix",
+			"Jojit fb"
 		]
 	},
 	"viewrelationships": "Tanawin ang pagkakaugnayan",
@@ -16,7 +17,7 @@
 	"ur-relationship-count-friends": "Si $1 ay mayroong $2 {{PLURAL:$2|kaibigan|mga kaibigan}}.",
 	"ur-add-friend": "Idagdag bilang kaibigan",
 	"ur-add-foe": "Idagdag bilang katunggali",
-	"ur-add-no-user": "Walang napiling tagagamit.\nHumiling lamang ng mga kaibigan/mga katunggali sa pamamagitan ng tamang kawing.",
+	"ur-add-no-user": "Walang napiling tagagamit.\nHumiling lamang ng mga kaibigan/mga katunggali sa pamamagitan ng tamang link.",
 	"ur-add-personal-message": "Magdagdag ng isang mensaheng pansarili",
 	"ur-remove-relationship-friend": "Tanggalin bilang kaibigan",
 	"ur-remove-relationship-foe": "Tanggalin bilang katunggali",
