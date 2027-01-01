@@ -1,12 +1,14 @@
 {
 	"@metadata": {
 		"authors": [
+			"LProfo",
 			"Mjbmr"
 		]
 	},
 	"giftmanager-public": "عمومی",
 	"giftmanager-private": "خصوصی",
 	"g-choose-file": "انتخاب پرونده:",
+	"g-current-image": "تصویر کنونی",
 	"g-give-all-message-title": "افزودن یک پیام",
 	"g-give-separator": "یا",
 	"g-go-back": "بازگشت به عقب",
